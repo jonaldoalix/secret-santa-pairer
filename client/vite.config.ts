@@ -16,7 +16,6 @@ export default defineConfig({
         "apple-touch-icon.png",
         "og-image.png",
         "robots.txt",
-        "sitemap.xml",
       ],
       manifest: {
         name: "Secret Santa Pairer",
